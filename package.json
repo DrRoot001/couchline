@@ -1,0 +1,34 @@
+{
+  "name": "couchline",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "e2e": "node e2e/e2e.mjs",
+    "icons": "node scripts/icons.mjs",
+    "zip": "npm run build && cd dist && zip -qr ../couchline-v$npm_package_version.zip ."
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "playwright": "^1.65.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^4.1.12"
+  },
+  "description": "Watch together, browser to browser: rooms, live chat, synced playback or tab streaming. No servers.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DrRoot001/couchline.git"
+  }
+}
